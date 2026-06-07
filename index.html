@@ -8,75 +8,30 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <div class="wrapper">
         <div class="catalog-menu">
-            <div class="catalog-menu__main">
+            <div class="catalog-menu__nav">
                 <h4>Каталог</h4>
 
-                <ul>
-                    <li class="is-active">
-                        <a href="#">Кухни</a>
-                        <svg width="6" height="9" viewBox="0 0 6 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 -0.707107 0.711278 0.70291 1.28516 8.22046)" stroke="#B5B5B5" stroke-width="1.8"/>
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 0.707107 0.711278 -0.70291 1.28125 0)" stroke="#B5B5B5" stroke-width="1.8"/>
-                        </svg>
-                    </li>
-                    <li>
-                        <a href="#">Шкафы</a>
-                        <svg width="6" height="9" viewBox="0 0 6 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 -0.707107 0.711278 0.70291 1.28516 8.22046)" stroke="#B5B5B5" stroke-width="1.8"/>
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 0.707107 0.711278 -0.70291 1.28125 0)" stroke="#B5B5B5" stroke-width="1.8"/>
-                        </svg>
-                    </li>
-                    <li>
-                        <a href="#">Для гостиной</a>
-                        <svg width="6" height="9" viewBox="0 0 6 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 -0.707107 0.711278 0.70291 1.28516 8.22046)" stroke="#B5B5B5" stroke-width="1.8"/>
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 0.707107 0.711278 -0.70291 1.28125 0)" stroke="#B5B5B5" stroke-width="1.8"/>
-                        </svg>
-                    </li>
-                    <li>
-                        <a href="#">Для спальни</a>
-                        <svg width="6" height="9" viewBox="0 0 6 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 -0.707107 0.711278 0.70291 1.28516 8.22046)" stroke="#B5B5B5" stroke-width="1.8"/>
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 0.707107 0.711278 -0.70291 1.28125 0)" stroke="#B5B5B5" stroke-width="1.8"/>
-                        </svg>
-                    </li>
-                    <li>
-                        <a href="#">Для ванной</a>
-                        <svg width="6" height="9" viewBox="0 0 6 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 -0.707107 0.711278 0.70291 1.28516 8.22046)" stroke="#B5B5B5" stroke-width="1.8"/>
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 0.707107 0.711278 -0.70291 1.28125 0)" stroke="#B5B5B5" stroke-width="1.8"/>
-                        </svg>
-                    </li>
-                    <li>
-                        <a href="#">Для гардеробных</a>
-                        <svg width="6" height="9" viewBox="0 0 6 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 -0.707107 0.711278 0.70291 1.28516 8.22046)" stroke="#B5B5B5" stroke-width="1.8"/>
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 0.707107 0.711278 -0.70291 1.28125 0)" stroke="#B5B5B5" stroke-width="1.8"/>
-                        </svg>
-                    </li>
-                    <li>
-                        <a href="#">Прихожие</a>
-                        <svg width="6" height="9" viewBox="0 0 6 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 -0.707107 0.711278 0.70291 1.28516 8.22046)" stroke="#B5B5B5" stroke-width="1.8"/>
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 0.707107 0.711278 -0.70291 1.28125 0)" stroke="#B5B5B5" stroke-width="1.8"/>
-                        </svg>
-                    </li>
-                    <li>
-                        <a href="#">Для детской</a>
-                        <svg width="6" height="9" viewBox="0 0 6 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 -0.707107 0.711278 0.70291 1.28516 8.22046)" stroke="#B5B5B5" stroke-width="1.8"/>
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 0.707107 0.711278 -0.70291 1.28125 0)" stroke="#B5B5B5" stroke-width="1.8"/>
-                        </svg>
-                    </li>
-                </ul>
+                <div data-menu-nav>
+                    <button type="button" role="tab" class="catalog-menu__tab"><span>Кухни</span></button>
+                    <button type="button" role="tab" class="catalog-menu__tab"><span>Шкафы</span></button>
+                    <button type="button" role="tab" class="catalog-menu__tab"><span>Для гостиной</span></button>
+                    <button type="button" role="tab" class="catalog-menu__tab"><span>Для спальни</span></button>
+                    <button type="button" role="tab" class="catalog-menu__tab"><span>Для ванной</span></button>
+                    <button type="button" role="tab" class="catalog-menu__tab"><span>Для гардеробных</span></button>
+                    <button type="button" role="tab" class="catalog-menu__tab"><span>Прихожие</span></button>
+                    <button type="button" role="tab" class="catalog-menu__tab"><span>Для детской</span></button>
+                </div>
             </div>
 
-            <div class="catalog-menu__sub" data-type="filter">
-                <div class="catalog-menu__sub-item">
+            <div class="catalog-menu__pane is-active" data-type="filter" data-menu-pane>
+                <button type="button" role="tab" class="catalog-menu__tab">Кухни</button>
+
+                <div class="catalog-menu__pane-item">
                     <h4>Форма</h4>
 
                     <ul>
@@ -90,7 +45,7 @@
                         <li><a href="#">без верхних шкафов</a></li>
                     </ul>
                 </div>
-                <div class="catalog-menu__sub-item">
+                <div class="catalog-menu__pane-item">
                     <h4>Материал</h4>
                     <ul>
                         <li><a href="#">Дсп</a></li>
@@ -100,7 +55,7 @@
                         <li><a href="#">Массив ясеня/ березы</a></li>
                     </ul>
                 </div>
-                <div class="catalog-menu__sub-item">
+                <div class="catalog-menu__pane-item">
                     <h4>Стиль</h4>
                     <ul>
                         <li><a href="#">современные</a></li>
@@ -116,136 +71,57 @@
                         <li><a href="#">кантри</a></li>
                     </ul>
                 </div>
-                <form class="catalog-menu__sub-item">
-                    <details class="catalog-filer" open>
-                        <summary>ЦВЕТ</summary>
-                        <div class="catalog-filer__content" data-type="colors">
-                            <div style="background-color:#FDE99A">
-                                <input type="checkbox" checked>
-                            </div>
-                            <div style="background-color:#F1F1D7">
-                                <input type="checkbox">
-                            </div>
-                            <div style="background-color:#F1F1D7">
-                                <input type="checkbox">
-                            </div>
-                            <div style="background-color:#C9F7E7">
-                                <input type="checkbox">
-                            </div>
-                            <div style="background-color:#B9E8FA">
-                                <input type="checkbox">
-                            </div>
-                            <div style="background-color:#E7E0C1">
-                                <input type="checkbox">
-                            </div>
-                            <div style="background-color:#DBE9C5">
-                                <input type="checkbox">
-                            </div>
-                            <div style="background-color:#E3D8BE">
-                                <input type="checkbox">
-                            </div>
-                            <div style="background-color:#C9E4F7">
-                                <input type="checkbox">
-                            </div>
-                            <div style="background-color:#AED3E7">
-                                <input type="checkbox">
-                            </div>
-                        </div>
-                    </details>
-                    
-                    <details class="catalog-filer">
-                        <summary>ЦЕНА</summary>
-                        <div class="catalog-filer__content">
-                            <a href="#">до 100 тыс.</a>
-                            <a href="#" class="is-active">до 200 тыс.</a>
-                            <a href="#">до 300 тыс.</a>
-                            <a href="#">до 400 тыс.</a>
-                            <a href="#">до 500 тыс.</a>
-                        </div>
-                    </details>
-                    
-                    <details class="catalog-filer">
-                        <summary>Размер</summary>
-                        <div class="catalog-filer__content" data-type="inputs">
-                            <label>H <input type="text" placeholder="30 см"></label>
-                            <label>W <input type="text" placeholder="80 см"></label>
-                            <label>D <input type="text" placeholder="30 см"></label>
-                        </div>
-                    </details>
-                </form>
             </div>
-            
-            
-        </div>
-    </div>
 
-    <div class="wrapper" style="margin-top:50px">
-        <div class="catalog-menu">
-            <div class="catalog-menu__main">
-                <h4>Каталог</h4>
+            <div class="catalog-menu__pane" data-type="filter" data-menu-pane>
+                <button type="button" role="tab" class="catalog-menu__tab">Шкафы</button>
 
-                <ul>
-                    <li>
-                        <a href="#">Кухни</a>
-                        <svg width="6" height="9" viewBox="0 0 6 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 -0.707107 0.711278 0.70291 1.28516 8.22046)" stroke="#B5B5B5" stroke-width="1.8"/>
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 0.707107 0.711278 -0.70291 1.28125 0)" stroke="#B5B5B5" stroke-width="1.8"/>
-                        </svg>
-                    </li>
-                    <li>
-                        <a href="#">Шкафы</a>
-                        <svg width="6" height="9" viewBox="0 0 6 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 -0.707107 0.711278 0.70291 1.28516 8.22046)" stroke="#B5B5B5" stroke-width="1.8"/>
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 0.707107 0.711278 -0.70291 1.28125 0)" stroke="#B5B5B5" stroke-width="1.8"/>
-                        </svg>
-                    </li>
-                    <li>
-                        <a href="#">Для гостиной</a>
-                        <svg width="6" height="9" viewBox="0 0 6 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 -0.707107 0.711278 0.70291 1.28516 8.22046)" stroke="#B5B5B5" stroke-width="1.8"/>
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 0.707107 0.711278 -0.70291 1.28125 0)" stroke="#B5B5B5" stroke-width="1.8"/>
-                        </svg>
-                    </li>
-                    <li>
-                        <a href="#">Для спальни</a>
-                        <svg width="6" height="9" viewBox="0 0 6 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 -0.707107 0.711278 0.70291 1.28516 8.22046)" stroke="#B5B5B5" stroke-width="1.8"/>
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 0.707107 0.711278 -0.70291 1.28125 0)" stroke="#B5B5B5" stroke-width="1.8"/>
-                        </svg>
-                    </li>
-                    <li class="is-active">
-                        <a href="#">Для ванной</a>
-                        <svg width="6" height="9" viewBox="0 0 6 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 -0.707107 0.711278 0.70291 1.28516 8.22046)" stroke="#B5B5B5" stroke-width="1.8"/>
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 0.707107 0.711278 -0.70291 1.28125 0)" stroke="#B5B5B5" stroke-width="1.8"/>
-                        </svg>
-                    </li>
-                    <li>
-                        <a href="#">Для гардеробных</a>
-                        <svg width="6" height="9" viewBox="0 0 6 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 -0.707107 0.711278 0.70291 1.28516 8.22046)" stroke="#B5B5B5" stroke-width="1.8"/>
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 0.707107 0.711278 -0.70291 1.28125 0)" stroke="#B5B5B5" stroke-width="1.8"/>
-                        </svg>
-                    </li>
-                    <li>
-                        <a href="#">Прихожие</a>
-                        <svg width="6" height="9" viewBox="0 0 6 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 -0.707107 0.711278 0.70291 1.28516 8.22046)" stroke="#B5B5B5" stroke-width="1.8"/>
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 0.707107 0.711278 -0.70291 1.28125 0)" stroke="#B5B5B5" stroke-width="1.8"/>
-                        </svg>
-                    </li>
-                    <li>
-                        <a href="#">Для детской</a>
-                        <svg width="6" height="9" viewBox="0 0 6 9" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 -0.707107 0.711278 0.70291 1.28516 8.22046)" stroke="#B5B5B5" stroke-width="1.8"/>
-                            <line y1="-0.9" x2="5.65591" y2="-0.9" transform="matrix(0.707107 0.707107 0.711278 -0.70291 1.28125 0)" stroke="#B5B5B5" stroke-width="1.8"/>
-                        </svg>
-                    </li>
-                </ul>
+                <div class="catalog-menu__pane-item">
+                    <h4>Форма Шкафы</h4>
+
+                    <ul>
+                        <li><a href="#">Прямые</a></li>
+                        <li><a href="#">угловые</a></li>
+                        <li><a href="#">п-образные</a></li>
+                        <li><a href="#" class="is-active">радиусные</a></li>
+                        <li><a href="#">встроенные</a></li>
+                        <li><a href="#">с барной стойкой</a></li>
+                        <li><a href="#">с пеналом</a></li>
+                        <li><a href="#">без верхних шкафов</a></li>
+                    </ul>
+                </div>
+                <div class="catalog-menu__pane-item">
+                    <h4>Материал</h4>
+                    <ul>
+                        <li><a href="#">Дсп</a></li>
+                        <li><a href="#">Мдф эмаль</a></li>
+                        <li><a href="#">Мдф пластик</a></li>
+                        <li><a href="#">Шпон</a></li>
+                        <li><a href="#">Массив ясеня/ березы</a></li>
+                    </ul>
+                </div>
+                <div class="catalog-menu__pane-item">
+                    <h4>Стиль</h4>
+                    <ul>
+                        <li><a href="#">современные</a></li>
+                        <li><a href="#">модерн</a></li>
+                        <li><a href="#">классика</a></li>
+                        <li><a href="#">ретро</a></li>
+                        <li><a href="#">хай-тек</a></li>
+                        <li><a href="#">прованс</a></li>
+                        <li><a href="#">лофт</a></li>
+                        <li><a href="#">минимализм</a></li>
+                        <li><a href="#">скандинавские</a></li>
+                        <li><a href="#">неоклассика</a></li>
+                        <li><a href="#">кантри</a></li>
+                    </ul>
+                </div>
             </div>
-            
-            <div class="catalog-menu__sub">
-                <div class="catalog-menu__sub-item">
+
+            <div class="catalog-menu__pane" data-menu-pane>
+                <button type="button" role="tab" class="catalog-menu__tab">Для гостиной</button>
+
+                <div class="catalog-menu__pane-item">
                     <h4 class="catalog-menu__header">Тумбы под раковину</h4>
                     
                     <a href="#" class="catalog-menu__card">
@@ -263,7 +139,7 @@
                         <img src="image.png" alt="">
                     </a>
                 </div>
-                <div class="catalog-menu__sub-item">
+                <div class="catalog-menu__pane-item">
                     <h4 class="catalog-menu__header">Шкаф пенал</h4>
                     
                     <a href="#" class="catalog-menu__card">
@@ -281,7 +157,7 @@
                         <img src="image.png" alt="">
                     </a>
                 </div>
-                <div class="catalog-menu__sub-item">
+                <div class="catalog-menu__pane-item">
                     <h4 class="catalog-menu__header">Зеркала</h4>
                     
                     <a href="#" class="catalog-menu__card">
@@ -299,7 +175,7 @@
                         <img src="image.png" alt="">
                     </a>
                 </div>
-                <div class="catalog-menu__sub-item">
+                <div class="catalog-menu__pane-item">
                     <h4 class="catalog-menu__header">Полки</h4>
                     
                     <a href="#" class="catalog-menu__card is-active">
