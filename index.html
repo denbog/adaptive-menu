@@ -11,9 +11,9 @@
     <script src="script.js" defer></script>
 </head>
 <body>
-    <div class="wrapper">
+    <div class="wrapper container">
         <div class="catalog-menu">
-            <div class="catalog-menu__nav">
+            <div class="catalog-menu__nav" role="tablist">
                 <h4>Каталог</h4>
 
                 <div data-menu-nav>
@@ -28,171 +28,175 @@
                 </div>
             </div>
 
-            <div class="catalog-menu__pane is-active" data-type="filter" data-menu-pane>
-                <button type="button" role="tab" class="catalog-menu__tab">Кухни</button>
+            <div class="catalog-menu__content">
+                <button type="button" role="tab" class="catalog-menu__tab"><span>Кухни</span></button>
 
-                <div class="catalog-menu__pane-item">
-                    <h4>Форма</h4>
+                <div class="catalog-menu__pane has-decoration is-active" data-type="filter" role="tabpanel">
 
-                    <ul>
-                        <li><a href="#">Прямые</a></li>
-                        <li><a href="#">угловые</a></li>
-                        <li><a href="#">п-образные</a></li>
-                        <li><a href="#" class="is-active">радиусные</a></li>
-                        <li><a href="#">встроенные</a></li>
-                        <li><a href="#">с барной стойкой</a></li>
-                        <li><a href="#">с пеналом</a></li>
-                        <li><a href="#">без верхних шкафов</a></li>
-                    </ul>
-                </div>
-                <div class="catalog-menu__pane-item">
-                    <h4>Материал</h4>
-                    <ul>
-                        <li><a href="#">Дсп</a></li>
-                        <li><a href="#">Мдф эмаль</a></li>
-                        <li><a href="#">Мдф пластик</a></li>
-                        <li><a href="#">Шпон</a></li>
-                        <li><a href="#">Массив ясеня/ березы</a></li>
-                    </ul>
-                </div>
-                <div class="catalog-menu__pane-item">
-                    <h4>Стиль</h4>
-                    <ul>
-                        <li><a href="#">современные</a></li>
-                        <li><a href="#">модерн</a></li>
-                        <li><a href="#">классика</a></li>
-                        <li><a href="#">ретро</a></li>
-                        <li><a href="#">хай-тек</a></li>
-                        <li><a href="#">прованс</a></li>
-                        <li><a href="#">лофт</a></li>
-                        <li><a href="#">минимализм</a></li>
-                        <li><a href="#">скандинавские</a></li>
-                        <li><a href="#">неоклассика</a></li>
-                        <li><a href="#">кантри</a></li>
-                    </ul>
-                </div>
-            </div>
+                    <div class="catalog-menu__pane-item">
+                        <h4>Форма</h4>
 
-            <div class="catalog-menu__pane" data-type="filter" data-menu-pane>
-                <button type="button" role="tab" class="catalog-menu__tab">Шкафы</button>
+                        <ul>
+                            <li><a href="#">Прямые</a></li>
+                            <li><a href="#">угловые</a></li>
+                            <li><a href="#">п-образные</a></li>
+                            <li><a href="#" class="is-active">радиусные</a></li>
+                            <li><a href="#">встроенные</a></li>
+                            <li><a href="#">с барной стойкой</a></li>
+                            <li><a href="#">с пеналом</a></li>
+                            <li><a href="#">без верхних шкафов</a></li>
+                        </ul>
+                    </div>
+                    <div class="catalog-menu__pane-item">
+                        <h4>Материал</h4>
+                        <ul>
+                            <li><a href="#">Дсп</a></li>
+                            <li><a href="#">Мдф эмаль</a></li>
+                            <li><a href="#">Мдф пластик</a></li>
+                            <li><a href="#">Шпон</a></li>
+                            <li><a href="#">Массив ясеня/ березы</a></li>
+                        </ul>
+                    </div>
+                    <div class="catalog-menu__pane-item">
+                        <h4>Стиль</h4>
+                        <ul>
+                            <li><a href="#">современные</a></li>
+                            <li><a href="#">модерн</a></li>
+                            <li><a href="#">классика</a></li>
+                            <li><a href="#">ретро</a></li>
+                            <li><a href="#">хай-тек</a></li>
+                            <li><a href="#">прованс</a></li>
+                            <li><a href="#">лофт</a></li>
+                            <li><a href="#">минимализм</a></li>
+                            <li><a href="#">скандинавские</a></li>
+                            <li><a href="#">неоклассика</a></li>
+                            <li><a href="#">кантри</a></li>
+                        </ul>
+                    </div>
+                </div>
 
-                <div class="catalog-menu__pane-item">
-                    <h4>Форма Шкафы</h4>
+                <button type="button" role="tab" class="catalog-menu__tab"><span>Шкафы</span></button>
 
-                    <ul>
-                        <li><a href="#">Прямые</a></li>
-                        <li><a href="#">угловые</a></li>
-                        <li><a href="#">п-образные</a></li>
-                        <li><a href="#" class="is-active">радиусные</a></li>
-                        <li><a href="#">встроенные</a></li>
-                        <li><a href="#">с барной стойкой</a></li>
-                        <li><a href="#">с пеналом</a></li>
-                        <li><a href="#">без верхних шкафов</a></li>
-                    </ul>
-                </div>
-                <div class="catalog-menu__pane-item">
-                    <h4>Материал</h4>
-                    <ul>
-                        <li><a href="#">Дсп</a></li>
-                        <li><a href="#">Мдф эмаль</a></li>
-                        <li><a href="#">Мдф пластик</a></li>
-                        <li><a href="#">Шпон</a></li>
-                        <li><a href="#">Массив ясеня/ березы</a></li>
-                    </ul>
-                </div>
-                <div class="catalog-menu__pane-item">
-                    <h4>Стиль</h4>
-                    <ul>
-                        <li><a href="#">современные</a></li>
-                        <li><a href="#">модерн</a></li>
-                        <li><a href="#">классика</a></li>
-                        <li><a href="#">ретро</a></li>
-                        <li><a href="#">хай-тек</a></li>
-                        <li><a href="#">прованс</a></li>
-                        <li><a href="#">лофт</a></li>
-                        <li><a href="#">минимализм</a></li>
-                        <li><a href="#">скандинавские</a></li>
-                        <li><a href="#">неоклассика</a></li>
-                        <li><a href="#">кантри</a></li>
-                    </ul>
-                </div>
-            </div>
+                <div class="catalog-menu__pane has-decoration" role="tabpanel">
+                    <div class="catalog-menu__pane-item">
+                        <h4>Форма Шкафы</h4>
 
-            <div class="catalog-menu__pane" data-menu-pane>
-                <button type="button" role="tab" class="catalog-menu__tab">Для гостиной</button>
+                        <ul>
+                            <li><a href="#">Прямые</a></li>
+                            <li><a href="#">угловые</a></li>
+                            <li><a href="#">п-образные</a></li>
+                            <li><a href="#" class="is-active">радиусные</a></li>
+                            <li><a href="#">встроенные</a></li>
+                            <li><a href="#">с барной стойкой</a></li>
+                            <li><a href="#">с пеналом</a></li>
+                            <li><a href="#">без верхних шкафов</a></li>
+                        </ul>
+                    </div>
+                    <div class="catalog-menu__pane-item">
+                        <h4>Материал</h4>
+                        <ul>
+                            <li><a href="#">Дсп</a></li>
+                            <li><a href="#">Мдф эмаль</a></li>
+                            <li><a href="#">Мдф пластик</a></li>
+                            <li><a href="#">Шпон</a></li>
+                            <li><a href="#">Массив ясеня/ березы</a></li>
+                        </ul>
+                    </div>
+                    <div class="catalog-menu__pane-item">
+                        <h4>Стиль</h4>
+                        <ul>
+                            <li><a href="#">современные</a></li>
+                            <li><a href="#">модерн</a></li>
+                            <li><a href="#">классика</a></li>
+                            <li><a href="#">ретро</a></li>
+                            <li><a href="#">хай-тек</a></li>
+                            <li><a href="#">прованс</a></li>
+                            <li><a href="#">лофт</a></li>
+                            <li><a href="#">минимализм</a></li>
+                            <li><a href="#">скандинавские</a></li>
+                            <li><a href="#">неоклассика</a></li>
+                            <li><a href="#">кантри</a></li>
+                        </ul>
+                    </div>
+                </div>
 
-                <div class="catalog-menu__pane-item">
-                    <h4 class="catalog-menu__header">Тумбы под раковину</h4>
-                    
-                    <a href="#" class="catalog-menu__card">
-                        <span>Металл</span>
-                        <img src="image.png" alt="">
-                    </a>
-                    
-                    <a href="#" class="catalog-menu__card">
-                        <span>ДСП</span>
-                        <img src="image.png" alt="">
-                    </a>
-                    
-                    <a href="#" class="catalog-menu__card">
-                        <span>Дерево</span>
-                        <img src="image.png" alt="">
-                    </a>
+                <button type="button" role="tab" class="catalog-menu__tab"><span>Для гостиной</span></button>
+
+                <div class="catalog-menu__pane has-cards" role="tabpanel">
+                    <div class="catalog-menu__pane-item">
+                        <h4 class="catalog-menu__header">Тумбы под раковину</h4>
+                        
+                        <a href="#" class="catalog-menu__card">
+                            <span>Металл</span>
+                            <img src="image.png" alt="">
+                        </a>
+                        
+                        <a href="#" class="catalog-menu__card">
+                            <span>ДСП</span>
+                            <img src="image.png" alt="">
+                        </a>
+                        
+                        <a href="#" class="catalog-menu__card">
+                            <span>Дерево</span>
+                            <img src="image.png" alt="">
+                        </a>
+                    </div>
+                    <div class="catalog-menu__pane-item">
+                        <h4 class="catalog-menu__header">Шкаф пенал</h4>
+                        
+                        <a href="#" class="catalog-menu__card">
+                            <span>Металл</span>
+                            <img src="image.png" alt="">
+                        </a>
+                        
+                        <a href="#" class="catalog-menu__card">
+                            <span>ДСП</span>
+                            <img src="image.png" alt="">
+                        </a>
+                        
+                        <a href="#" class="catalog-menu__card">
+                            <span>Дерево</span>
+                            <img src="image.png" alt="">
+                        </a>
+                    </div>
+                    <div class="catalog-menu__pane-item">
+                        <h4 class="catalog-menu__header">Зеркала</h4>
+                        
+                        <a href="#" class="catalog-menu__card">
+                            <span>Металл</span>
+                            <img src="image.png" alt="">
+                        </a>
+                        
+                        <a href="#" class="catalog-menu__card">
+                            <span>ДСП</span>
+                            <img src="image.png" alt="">
+                        </a>
+                        
+                        <a href="#" class="catalog-menu__card">
+                            <span>Дерево</span>
+                            <img src="image.png" alt="">
+                        </a>
+                    </div>
+                    <div class="catalog-menu__pane-item">
+                        <h4 class="catalog-menu__header">Полки</h4>
+                        
+                        <a href="#" class="catalog-menu__card is-active">
+                            <span>Металл</span>
+                            <img src="image.png" alt="">
+                        </a>
+                        
+                        <a href="#" class="catalog-menu__card">
+                            <span>ДСП</span>
+                            <img src="image.png" alt="">
+                        </a>
+                        
+                        <a href="#" class="catalog-menu__card">
+                            <span>Дерево</span>
+                            <img src="image.png" alt="">
+                        </a>
+                    </div>
                 </div>
-                <div class="catalog-menu__pane-item">
-                    <h4 class="catalog-menu__header">Шкаф пенал</h4>
-                    
-                    <a href="#" class="catalog-menu__card">
-                        <span>Металл</span>
-                        <img src="image.png" alt="">
-                    </a>
-                    
-                    <a href="#" class="catalog-menu__card">
-                        <span>ДСП</span>
-                        <img src="image.png" alt="">
-                    </a>
-                    
-                    <a href="#" class="catalog-menu__card">
-                        <span>Дерево</span>
-                        <img src="image.png" alt="">
-                    </a>
-                </div>
-                <div class="catalog-menu__pane-item">
-                    <h4 class="catalog-menu__header">Зеркала</h4>
-                    
-                    <a href="#" class="catalog-menu__card">
-                        <span>Металл</span>
-                        <img src="image.png" alt="">
-                    </a>
-                    
-                    <a href="#" class="catalog-menu__card">
-                        <span>ДСП</span>
-                        <img src="image.png" alt="">
-                    </a>
-                    
-                    <a href="#" class="catalog-menu__card">
-                        <span>Дерево</span>
-                        <img src="image.png" alt="">
-                    </a>
-                </div>
-                <div class="catalog-menu__pane-item">
-                    <h4 class="catalog-menu__header">Полки</h4>
-                    
-                    <a href="#" class="catalog-menu__card is-active">
-                        <span>Металл</span>
-                        <img src="image.png" alt="">
-                    </a>
-                    
-                    <a href="#" class="catalog-menu__card">
-                        <span>ДСП</span>
-                        <img src="image.png" alt="">
-                    </a>
-                    
-                    <a href="#" class="catalog-menu__card">
-                        <span>Дерево</span>
-                        <img src="image.png" alt="">
-                    </a>
-                </div>
+
             </div>
         </div>
     </div>
