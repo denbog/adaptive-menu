@@ -103,6 +103,7 @@ body {
     cursor: pointer;
     font-family: inherit;
     font-size: inherit;
+    padding: 0;
     text-transform: uppercase;
 
     display: flex;
@@ -114,7 +115,6 @@ body {
     background-position: right center;
     background-size: contain;
 
-    padding: 0;
 
     span {
         display: inline-block;
@@ -171,15 +171,14 @@ body {
 
     display: none;
 
-    &.is-active {
-        display: contents;
-    }
-
     .catalog-menu__tab {
         display: none;
     }
 
-    
+    &.is-active {
+        display: contents;
+        animation: fade-in 500ms;
+    }
 
     &.has-cards {
         gap: var(--content-padding);
@@ -316,4 +315,9 @@ body {
             transition-duration: 500ms;
         }
     }
+}
+
+@keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
 }
