@@ -2,7 +2,7 @@ const CatalogMenu = (function () {
     let menu = null;
     let activePane = 0;
 
-    const isMobile = window.matchMedia('(max-width: 1000px)');
+    const isMobile = window.matchMedia('(max-width: 576px)');
 
     function open(index) {
         if (index === activePane) {
@@ -16,13 +16,7 @@ const CatalogMenu = (function () {
 
         menu.querySelectorAll('[role="tab"].is-active, [role="tabpanel"].is-active').forEach((el) => el.classList.remove('is-active'));
         menu.querySelectorAll('[role="tab"]:nth-of-type(' + index + ')').forEach((el) => el.classList.add('is-active'));
-
-        console.log(index);
-
-        const pane = menu.querySelector('[role="tabpanel"]:nth-of-type(' + index + ')');
-        if (pane) {
-            pane.classList.add('is-active');
-        }
+        menu.querySelector('[role="tabpanel"]:nth-of-type(' + index + ')')?.classList.add('is-active');
 
         activePane = index;
     }
